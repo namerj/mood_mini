@@ -1,0 +1,84 @@
+@import "./font/iconfont.css";
+$primary-color: #FFB6C1;
+$primary-blue: #7db3ff;
+$primary-yellow: #fcdcb3;
+$primary-pink: #FFB6C1;
+$primary-grey: #E6E6FA;
+$linear-gradient-primary: linear-gradient(90deg, #f5bfc6 0%, #fff1f3 100%);
+$linear-gradient-green: linear-gradient(90deg, #a9ffa9 0%, #d7f4d7 100%);
+$linear-gradient-purple: linear-gradient(90deg, #a394f9 0%, #d4cdfd 100%);
+$linear-gradient-yellow: linear-gradient(90deg, #fee2b2 0%, #fff4e2 100%);
+// 间距
+$spacing-unit: 16rpx;
+$font-weights: (
+  medium: 500,
+  semi-bold: 600,
+);
+$border-radius: 16rpx;
+$padding: 32rpx;
+$margin: 32rpx;
+$box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+$transition-duration: 0.3s;
+
+.page-container {
+  padding: $padding;
+}
+.mood-card {
+  background-color: #ffffff;
+  transition: all 0.2s ease;
+  transform-origin: center;
+  border-radius: 32rpx; // 增大圆角
+  box-shadow: 0 4rpx 20rpx rgba(0, 0, 0, 0.12); // 增强阴影
+  padding: 40rpx; // 添加内边距
+  margin-bottom: 24rpx;
+
+  .header {
+    font-weight: 400;
+    font-size: 40rpx;
+    color: #333;
+    height: 48rpx;
+    line-height: 48rpx;
+    margin-bottom: 24rpx;
+  }
+}
+
+.mood-picker {
+  height: 80rpx;
+  background: #f8f8f8;
+  border-radius: 12rpx;
+  padding: 0 24rpx;
+  font-size: 28rpx;
+
+  .picker-content {
+    height: 80rpx;
+    background: #f8f8f8;
+    border-radius: 16rpx;
+    font-size: 28rpx;
+    color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    .value {
+      color: #333;
+    }
+    .placeholder {
+      color: #808080;
+    }
+    .icon-caret-down,
+    .icon-caret-up {
+      font-size: 32rpx;
+      color: #999;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+  }
+}
+
+input {
+  height: 80rpx;
+  background: #f8f8f8;
+  border-radius: 16rpx;
+  padding: 0 24rpx;
+  font-size: 28rpx;
+}
